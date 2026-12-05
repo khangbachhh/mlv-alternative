@@ -7,10 +7,10 @@
   "download_url_windows": "https://github.com/khangbachhh/mlv-alternative/releases/download/v1.0.1/MLV_Setup_Windows_x64.exe",
   "download_url_windows_x86": "https://github.com/khangbachhh/mlv-alternative/releases/download/v1.0.1/MLV_Setup_Windows_x86.exe",
   "download_url_windows_arm64": "https://github.com/khangbachhh/mlv-alternative/releases/download/v1.0.1/MLV_Setup_Windows_arm64.exe",
-  "sha256_macos": "61073e8fa8fddb15cabc1e63e92cee290fb1cf07a19313ee228b799e1b442f1d",
-  "sha256_windows": "e36d04eeb56a4fbc9a6ac7adf9841bf4211bca82effb3d84f6b69fb94876c548",
-  "sha256_windows_x86": "8ca1200770b3240ae6bef4a71a3c118d52c4ea2fc8cbf96206029ac82a981cad",
-  "sha256_windows_arm64": "07057e7f21f2bb6930d182966d16003ec42b5ce2f3d52dbcbbd3430bb4495a78",
-  "signature_ed25519": "f1b611b151b9d0b4a9e7bd25adaa6f85d634b48c2f2973cbc1f2a63625f1a9f35bb6f83a87d8403d49492c7fe8561217458acdac04ebb0bc5596d45d647b580e",
-  "release_notes": "MLV v1.0.1 — Direct Alt Key chip in compact pill (macOS & Windows), zero-SxS Windows installer fix, signed Ed25519 updates & in-app Feedback."
+  "sha256_macos": "905ffaf144d0c1fec5cf0bd310cd3458181c3ca818455311c64d010e11bb3272",
+  "sha256_windows": "af87739984b35b092bead548fb2030d83f9cf112fc94f634e7a53492be44b963",
+  "sha256_windows_x86": "89fbd91377768e890f891232608f60ea0b9bae0e93dd49fbb2e1dfa8178adbf4",
+  "sha256_windows_arm64": "94b92d777c6e28f3a647aba84a0fdac223986a709d34be1bdecdb18571b88093",
+  "signature_ed25519": "2b5cd00c12dcbef98252ea9161627a54215f497b4b22c8af66a75db22b000dd25aac69d85994e64d3fea7591f7b2b4453f4b1b1b2eea508159b18d706150dc03",
+  "release_notes": "MLV v1.0.1 — Direct Alt Key chip in compact pill, 3-hour auto update check & verified in-app updates (macOS & Windows), zero-SxS Windows installer & in-app Feedback."
 }
