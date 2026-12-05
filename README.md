@@ -22,6 +22,10 @@ Download the latest release from the official website **[imbartist.pages.dev/mlv
 | **Windows ARM64 (`arm64`)** *(Installer)* | `MLV_Setup_Windows_arm64.exe` | Native ARM64 for Snapdragon / ARM PCs |
 | **Windows ARM64 (`arm64`)** *(Portable)* | `MLV_Windows_arm64_UNSIGNED-DEV.zip` | Extract and run native ARM64 `MLV.exe` |
 
+### Version History & Previous Releases
+* **Hotfixes (`vX.Y.Z-hN`, e.g. `1.0.0-h1`)** update the active release in-place and are not archived separately.
+* **Versioned releases (`1.0.1`, `1.1.0`, `2.0.0`, ...)** are permanently archived on [GitHub Releases](https://github.com/khangbachhh/mlv-alternative/releases) and **[imbartist.pages.dev/mlv/#lich-su](https://imbartist.pages.dev/mlv/#lich-su)** so older versions remain downloadable.
+
 ---
 
 ## Compatibility
@@ -95,7 +99,7 @@ MLV is 100% free. If it helps your workflow, you can buy the author a coffee via
 
 **MLV** (`v1.0.0-h1`) là ứng dụng desktop gọn nhẹ cho **macOS** và **Windows**, nhận diện **tông nhạc (Camelot / Major–Minor)**, **BPM**, **độ lệch A4 (cents)**, **6 gợi ý hòa âm** và **phổ 84 nốt (C1–B7)** theo thời gian thực hoặc kéo thả file **WAV, MP3, FLAC, AIFF, M4A** (lưu 200 bài, xuất CSV UTF-8), **miễn phí 100%** và ghim nổi không cướp focus DAW.
 
-* **Trang tải chính thức:** [imbartist.pages.dev/mlv](https://imbartist.pages.dev/mlv) · [GitHub Releases](https://github.com/khangbachhh/mlv-alternative/releases/latest)
+* **Trang tải chính thức:** [imbartist.pages.dev/mlv](https://imbartist.pages.dev/mlv) · [GitHub Releases](https://github.com/khangbachhh/mlv-alternative/releases/latest) · [Lịch sử bản cũ](https://imbartist.pages.dev/mlv/#lich-su) *(hotfix cập nhật đè bản hiện hành; các bản `1.0.1`, `2.0.0`... được lưu vĩnh viễn để tải lại)*
 * **Tương thích:** macOS `14.2+` thu toàn hệ thống / từng app không cần driver ảo (`13.0–14.1` dùng offline & Input/BlackHole; chạy native cả Apple Silicon & Intel); Windows `7/8/8.1/10/11` cho cả `x64` (64-bit), `x86` (32-bit) và `ARM64` native, độc lập không cần `.NET`/`VC++` *(Windows N/KN đọc MP3/FLAC/M4A cần Media Feature Pack)*. Hộp thoại **Góp ý / Báo lỗi** có sẵn ngay trong cả app macOS và Windows.
 * **Cài đặt nhanh:** macOS mở `MLV_Setup_macOS.pkg` (nếu chặn lần đầu: chuột phải `MLV.app` → **Open** hoặc **Privacy & Security → Open Anyway**); Windows chọn `MLV_Setup_Windows_x64.exe` / `x86.exe` / `arm64.exe` hoặc giải nén `.zip` (nếu hiện SmartScreen: **More info → Run anyway**).
 * **Ủng hộ tác giả (tự nguyện):** **MoMo / VietQR** `PSP2633711500000132` (`PHAM KHANG BACH`) · **Ko-fi** https://ko-fi.com/khangbachhh
