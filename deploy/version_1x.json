@@ -1,6 +1,6 @@
 {
-  "latest_version": "1.0.2",
-  "display_version": "1.0.2",
+  "latest_version": "1.0.99",
+  "display_version": "1.0.99",
   "min_supported_version": "1.0.0",
   "download_url": "https://github.com/khangbachhh/mlv-alternative/releases/download/v1.0.2/MLV_Setup_macOS.pkg",
   "download_url_macos": "https://github.com/khangbachhh/mlv-alternative/releases/download/v1.0.2/MLV_Setup_macOS.pkg",
@@ -11,6 +11,6 @@
   "sha256_windows": "5cf3c2dffa479fc298c161c12f8c0c6decead1d13cf5bb75024e55f08d408820",
   "sha256_windows_x86": "de2e4b69923731daf72376b218cceecb65150dfb286ddbe6eb9f879375dcadf2",
   "sha256_windows_arm64": "675f3644dd9c719431c718fd023e8eae2dde90b2e967de2b917bd61c73428b95",
-  "signature_ed25519": "6201af1e3118a3b9eea47d5321ab86e60dab32c92f48bc5bd86d867ead598fb28295350019dafc1bea1ef4ec0a188ffb1ac3237a4d750c6e2250db48391e4004",
-  "release_notes": "MLV v1.0.2 — Streamlined 544px compact pill (ALT under Key, heart-only Donate icon), Obsidian dark Windows Feedback dialog, 3h auto-check & SHA-256 verified in-app updates."
+  "signature_ed25519": "79eea1f92625d616801d5648dc0ee7e6ef0e175f2c74c5205c4fc3c3f9f9a821511c5c396439896860c65c09fed6bf321ffd54af998f4953d55b87b72b9f6003",
+  "release_notes": "[TEST] Bản cập nhật thử nghiệm v1.0.99 — test tải trong app, kiểm tra SHA-256 & tự cài đặt (cài lại bộ cài v1.0.2 thật)."
 }
