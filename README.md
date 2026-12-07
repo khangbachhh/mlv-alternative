@@ -2,13 +2,15 @@
 
 **English** · [Tiếng Việt](#tiếng-việt)
 
-**MLV** (`v1.0.3`) is a lightweight desktop analyzer for **macOS** and **Windows** that detects **musical key (Camelot / Major–Minor)**, **tempo (BPM)**, **A4 tuning offset (cents)**, **6 compatible harmonic mixes**, and an **84-note spectrum (C1–B7)** in real time or directly from audio files.
+**MLV** (`v1.0.4`) is a lightweight desktop analyzer for **macOS** and **Windows** that detects **musical key (Camelot / Major–Minor)**, **tempo (BPM)**, **A4 tuning offset (cents)**, **6 compatible harmonic mixes**, and an **84-note spectrum (C1–B7)** in real time or directly from audio files.
 
 It is **100% free**, works out of the box with no account or feature gates, and floats cleanly above any DAW without stealing keyboard or MIDI focus.
 
 ---
 
-## Download (`v1.0.3`)
+## Download (`v1.0.4`)
+
+* **What's new in `v1.0.4`:** stronger Spot Mode Key & Tempo accuracy across EDM/Pop/Rap drops (sawtooth bass 5th-harmonic suppression, Aeolian `+1 Fifth` rescue, balanced half-split guard, and coherent-window + bar-periodicity BPM tracking).
 
 Download the latest release from the official website **[imbartist.pages.dev/mlv](https://imbartist.pages.dev/mlv)** or directly from [GitHub Releases](https://github.com/khangbachhh/mlv-alternative/releases/latest):
 
@@ -97,7 +99,7 @@ MLV is 100% free. If it helps your workflow, you can buy the author a coffee via
 
 [Back to English](#mlv--real-time-key-bpm--note-spectrum-analyzer)
 
-**MLV** (`v1.0.3`) là ứng dụng desktop gọn nhẹ cho **macOS** và **Windows**, nhận diện **tông nhạc (Camelot / Major–Minor)**, **BPM**, **độ lệch A4 (cents)**, **6 gợi ý hòa âm** và **phổ 84 nốt (C1–B7)** theo thời gian thực hoặc kéo thả file **WAV, MP3, FLAC, AIFF, M4A** (lưu 200 bài, xuất CSV UTF-8), **miễn phí 100%** và ghim nổi không cướp focus DAW.
+**MLV** (`v1.0.4`) là ứng dụng desktop gọn nhẹ cho **macOS** và **Windows**, nhận diện **tông nhạc (Camelot / Major–Minor)**, **BPM**, **độ lệch A4 (cents)**, **6 gợi ý hòa âm** và **phổ 84 nốt (C1–B7)** theo thời gian thực hoặc kéo thả file **WAV, MP3, FLAC, AIFF, M4A** (lưu 200 bài, xuất CSV UTF-8), **miễn phí 100%** và ghim nổi không cướp focus DAW. *(Bản `v1.0.4` nâng cấp độ chính xác đo Key & BPM ở chế độ Spot 32s.)*
 
 * **Trang tải chính thức:** [imbartist.pages.dev/mlv](https://imbartist.pages.dev/mlv) · [GitHub Releases](https://github.com/khangbachhh/mlv-alternative/releases/latest) · [Lịch sử bản cũ](https://imbartist.pages.dev/mlv/#lich-su) *(mỗi nhánh `1.0`, `1.1`, `2.1`… được lưu vĩnh viễn theo bản vá `.Z` mới nhất của nhánh đó)*
 * **Tương thích:** macOS `14.2+` thu toàn hệ thống / từng app không cần driver ảo (`13.0–14.1` dùng offline & Input/BlackHole; chạy native cả Apple Silicon & Intel); Windows `7/8/8.1/10/11` cho cả `x64` (64-bit), `x86` (32-bit) và `ARM64` native, độc lập không cần `.NET`/`VC++` *(Windows N/KN đọc MP3/FLAC/M4A cần Media Feature Pack)*. Hộp thoại **Góp ý / Báo lỗi** có sẵn ngay trong cả app macOS và Windows.
