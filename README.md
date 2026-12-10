@@ -155,6 +155,12 @@ MLV is 100% free. If it helps your workflow, you can buy the author a coffee via
 
 [Back to English](#mlv--real-time-key-bpm-live-chords--midi-export)
 
+<p align="center">
+  <a href="https://imbartist.pages.dev/mlv/?lang=vi">
+    <img src="https://imbartist.pages.dev/mlv/assets/mlv_showcase_v11_vi.png?v=1" alt="Giao diện Studio HUD và Thanh thu gọn MLV v1.1.0" width="880" />
+  </a>
+</p>
+
 **MLV (`v1.1.0`)** là ứng dụng desktop C++20 gọn nhẹ cho **macOS** và **Windows**, nhận diện **tông nhạc (Camelot / Major–Minor)**, **BPM**, **vòng hợp âm thời gian thực 60 lớp (gồm cả `7 / maj7 / m7`)**, **xuất thẳng file MIDI chuẩn tempo (1-Click Export MIDI)**, **độ lệch A4 (cents)**, **6 gợi ý hòa âm** và **phổ 84 nốt (C1–B7)** theo thời gian thực hoặc kéo thả file **WAV, MP3, FLAC, AIFF, M4A** (lưu 200 bài, xuất CSV UTF-8), **miễn phí 100%** và ghim nổi không cướp focus DAW.
 
 * **Điểm mới chính thức trên `v1.1.0`:**
