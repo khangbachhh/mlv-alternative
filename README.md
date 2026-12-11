@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Version-v1.1.0-34d399?style=flat-square" alt="Version v1.1.0" />
-  <img src="https://img.shields.io/badge/v1.1.0%20Download-Coming%20Soon-ffb347?style=flat-square" alt="Download Coming Soon" />
+  <img src="https://img.shields.io/badge/Download-macOS%20%7C%20Windows-34d399?style=flat-square" alt="Download MLV v1.1.0" />
   <img src="https://img.shields.io/badge/Platform-macOS%20Universal%20%7C%20Windows%20x64%2Fx86%2FARM64-38bdf8?style=flat-square" alt="Platforms" />
   <img src="https://img.shields.io/badge/Price-100%25%20Free%20%C2%B7%20Offline%20C%2B%2B20-ff6b4a?style=flat-square" alt="100% Free" />
 </p>
@@ -43,14 +43,20 @@ It is **100% free**, runs completely offline with zero account, zero cloud uploa
 
 ---
 
-## Download
+## Download (`v1.1.0`)
 
-> **MLV `v1.1.0` installers: Coming Soon** *(Sắp phát hành — link tải & tự động cập nhật `v1.1.0` sẽ sớm được mở tại **[imbartist.pages.dev/mlv](https://imbartist.pages.dev/mlv)** và [GitHub Releases](https://github.com/khangbachhh/mlv-alternative/releases)).*
-
-While `v1.1.0` packages are finalized for public rollout, the current archived stable release **`v1.0.5`** remains available below:
+| Platform | Installer / Package (`v1.1.0`) | Notes |
+|---|---|---|
+| **macOS** *(Apple Silicon + Intel)* | [`MLV_Setup_macOS.pkg`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Setup_macOS.pkg) | Standard installer to `/Applications` |
+| **Windows 64-bit (`x64`)** *(Installer)* | [`MLV_Setup_Windows_x64.exe`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Setup_Windows_x64.exe) | Per-user install, no Admin rights required |
+| **Windows 64-bit (`x64`)** *(Portable)* | [`MLV_Windows_x64_UNSIGNED-DEV.zip`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Windows_x64_UNSIGNED-DEV.zip) | Extract and run `MLV.exe` directly |
+| **Windows 32-bit (`x86`)** *(Installer)* | [`MLV_Setup_Windows_x86.exe`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Setup_Windows_x86.exe) | 32-bit Windows 7 / 8 / 10 / 11 installer |
+| **Windows 32-bit (`x86`)** *(Portable)* | [`MLV_Windows_x86_UNSIGNED-DEV.zip`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Windows_x86_UNSIGNED-DEV.zip) | Extract and run 32-bit `MLV.exe` directly |
+| **Windows ARM64 (`arm64`)** *(Installer)* | [`MLV_Setup_Windows_arm64.exe`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Setup_Windows_arm64.exe) | Native ARM64 for Snapdragon / ARM PCs |
+| **Windows ARM64 (`arm64`)** *(Portable)* | [`MLV_Windows_arm64_UNSIGNED-DEV.zip`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Windows_arm64_UNSIGNED-DEV.zip) | Extract and run native ARM64 `MLV.exe` |
 
 <details>
-<summary>Temporary stable download: MLV <code>v1.0.5</code> (macOS &amp; Windows)</summary>
+<summary>Archived generation 1.0: MLV <code>v1.0.5</code> (macOS &amp; Windows)</summary>
 
 | Platform | Installer / Package (`v1.0.5`) | Notes |
 |---|---|---|
@@ -73,14 +79,14 @@ While `v1.1.0` packages are finalized for public rollout, the current archived s
 ## Security, Privacy & Verification
 
 * **Zero network audio & zero tracking:** All DSP, chord inference, and MIDI export run locally in C++20. The only optional network requests are explicit update manifest checks (verified via embedded **Ed25519 signature + SHA-256**) and user-submitted feedback.
-* **Verified in-app updates:** Every update downloaded inside MLV is checked against the Ed25519-signed [`deploy/version_1x.json`](deploy/version_1x.json) SHA-256 digest before launch. *(SHA-256 digests for `v1.1.0` will publish here when downloads go live; current live `v1.0.5` installer checksums below:)*
+* **Verified in-app updates:** Every update downloaded inside MLV is checked against the Ed25519-signed [`deploy/version_1x.json`](deploy/version_1x.json) SHA-256 digest before launch.
 
-| Active `v1.0.5` Installer | SHA-256 Digest |
+| `v1.1.0` Installer | SHA-256 Digest |
 |---|---|
-| `MLV_Setup_macOS.pkg` | `efaadea47b0a7bc3264dd7c5291eb6b12840e808945a503c317bd75cc2384235` |
-| `MLV_Setup_Windows_x64.exe` | `988ea34610c9e2fa6c86b303dc0b0cd396ca0d19d44e836261057b00e392b13a` |
-| `MLV_Setup_Windows_x86.exe` | `8afd8769766beed2e1a8666abf62609f1a13485f1549a1d54467320af205b17f` |
-| `MLV_Setup_Windows_arm64.exe` | `8d4bafb80ad735f40863dddaab795ba6d901f37a6822060d054bf8b006ba852e` |
+| `MLV_Setup_macOS.pkg` | `2fde13b0af1bad61cc27d4c5b60f0337467063fd34c634fc6ad6e043927444f6` |
+| `MLV_Setup_Windows_x64.exe` | `860203e5b160f12d10cdc3739dcbef84e47674cbaeed7ffeca1780ee3e71c068` |
+| `MLV_Setup_Windows_x86.exe` | `dba4ce0324e59effa247925dbbfd900fb4f3c25bf02b5361f7e173b7065a59dc` |
+| `MLV_Setup_Windows_arm64.exe` | `12f8593f54610a9aaff9a1834dc484058582608e4fd68d6adc155edae8741565` |
 
 ---
 
@@ -168,6 +174,6 @@ MLV is 100% free. If it helps your workflow, you can buy the author a coffee via
   * **Xuất file MIDI theo tempo (1-Click Export MIDI):** Bấm là xuất ngay file `.mid` xếp sẵn voicing 4 nốt kéo thẳng vào **FL Studio / Ableton / Logic**.
   * **Khóa Tempo chống lệch Vocal & LogCQT Sub-Bass:** Hết nhảy `0.1–0.5 BPM` khi vocal/nhạc cụ vào, bắt Key sub-bass sâu & phục hồi mượt qua breakdown → drop.
   * **Nút tắt nhanh `×` ngay bên ngoài** trên cả Thanh thu gọn (`580px`) & Studio HUD (`Cmd+Q` / `Ctrl+Q`).
-* **Tải xuống `v1.1.0`:** **Sắp phát hành** tại [imbartist.pages.dev/mlv](https://imbartist.pages.dev/mlv) · [GitHub Releases](https://github.com/khangbachhh/mlv-alternative/releases) *(trong lúc chờ mở link tải `v1.1.0`, bạn vẫn có thể tải tạm bản ổn định `v1.0.5` ở mục [Lịch sử bản cũ](https://imbartist.pages.dev/mlv/#lich-su))*.
+* **Tải xuống `v1.1.0`:** **v1.1.0** đã phát hành chính thức tại [imbartist.pages.dev/mlv/vi/](https://imbartist.pages.dev/mlv/vi/) · [GitHub Releases](https://github.com/khangbachhh/mlv-alternative/releases/tag/v1.1.0) *(nhánh cũ `v1.0.5` vẫn được lưu vĩnh viễn tại mục [Lịch sử phiên bản](https://imbartist.pages.dev/mlv/vi/#lich-su))*.
 * **Tương thích:** macOS `14.2+` thu toàn hệ thống / từng app không cần driver ảo (`13.0–14.1` dùng offline & Input/BlackHole; chạy native cả Apple Silicon & Intel); Windows `7/8/8.1/10/11` cho cả `x64` (64-bit), `x86` (32-bit) và `ARM64` native, độc lập không cần `.NET`/`VC++` *(Windows N/KN đọc MP3/FLAC/M4A cần Media Feature Pack)*. Hộp thoại **Góp ý / Báo lỗi** có sẵn ngay trong cả app macOS và Windows.
 * **Ủng hộ tác giả (tự nguyện):** **MoMo / VietQR** `PSP2633711500000132` (`PHAM KHANG BACH`) · **Ko-fi** https://ko-fi.com/khangbachhh
