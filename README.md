@@ -1,38 +1,39 @@
 # MLV — Real-Time Key, BPM, Live Chords & MIDI Export
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Version-v1.1.0-34d399?style=flat-square" alt="Version v1.1.0" />
-  <img src="https://img.shields.io/badge/Download-macOS%20%7C%20Windows-34d399?style=flat-square" alt="Download MLV v1.1.0" />
+  <img src="https://img.shields.io/badge/Version-v1.1.1-34d399?style=flat-square" alt="Version v1.1.1" />
+  <img src="https://img.shields.io/badge/Download-macOS%20%7C%20Windows-34d399?style=flat-square" alt="Download MLV v1.1.1" />
   <img src="https://img.shields.io/badge/Platform-macOS%20Universal%20%7C%20Windows%20x64%2Fx86%2FARM64-38bdf8?style=flat-square" alt="Platforms" />
   <img src="https://img.shields.io/badge/Price-100%25%20Free%20%C2%B7%20Offline%20C%2B%2B20-ff6b4a?style=flat-square" alt="100% Free" />
 </p>
 
 **English** · [Tiếng Việt](#tiếng-việt)
 
-**MLV (`v1.1.0`)** is a lightweight native C++20 desktop analyzer for **macOS** and **Windows** that detects **musical key (Camelot / Major–Minor)**, **rock-solid tempo (BPM)**, **live chord progressions (60 classes including `7`, `maj7`, `m7`)**, **1-click tempo-synced MIDI export (`.mid`)**, **A4 tuning offset (cents)**, **6 compatible harmonic mixes**, and an **84-note spectrum (C1–B7)** in real time or directly from audio files.
+**MLV (`v1.1.1`)** is a lightweight native C++20 desktop analyzer for **macOS** and **Windows** that detects **musical key (Camelot / Major–Minor)**, **rock-solid tempo (BPM)**, **live chord progressions (60 classes including `7`, `maj7`, `m7`)**, **1-click tempo-synced MIDI export (`.mid`)**, **A4 tuning offset (cents)**, **6 compatible harmonic mixes**, and an **84-note spectrum (C1–B7)** in real time or directly from audio files.
 
 It is **100% free**, runs completely offline with zero account, zero cloud upload, zero telemetry, and floats cleanly above any DAW without stealing keyboard or MIDI focus.
 
 <p align="center">
   <a href="https://imbartist.pages.dev/mlv/">
-    <img src="https://imbartist.pages.dev/mlv/assets/mlv_showcase_v11.png?v=2" alt="MLV v1.1.0 Studio HUD & Compact Pill" width="880" />
+    <img src="https://imbartist.pages.dev/mlv/assets/mlv_showcase_v11.png?v=2" alt="MLV v1.1.1 Studio HUD & Compact Pill" width="880" />
   </a>
 </p>
 
 ---
 
-## What's New in `v1.1.0`
+## What's New in `v1.1.1`
 
+* **Balanced Major ↔ Minor Key Accuracy (Variant H3):** Fixes relative Major/Minor flips in both directions (`Spot25: 82.7%`, `Compat: 90.7%`, `FullFile: 92.0%` across the 162-track benchmark with `0` regressions) — handling harmonic minor cadences, Aeolian `bVI–bVII–i`, and Pop Major `I–V–vi–IV` / `I–iii–vi–IV` progressions reliably.
 * **Live 7th Chord Progression (60 Classes):** Hybrid **NNLS harmonic deconvolution + causal INT8 TCN + Viterbi tracker** detects `Major`, `Minor`, `Dominant 7`, `maj7`, and `m7` chords in real time (`Am9 → Am7 → Fmaj7 → Em7`), highlights active diatonic scale chords, and upgrades triads to 7ths cleanly without false positives.
 * **1-Click Tempo-Synced MIDI Export (`Export MIDI`):** Exports clean, voice-led 4-note chord progressions (`.mid`) locked to detected BPM — ready to drag straight into **FL Studio, Ableton Live, or Logic Pro**.
 * **Vocal-Safe Tempo Locking & LogCQT Sub-Bass:** Prevents `0.1–0.5 BPM` drift when vocals or synths enter, improves deep sub-bass Key accuracy via LogCQT, and recovers smoothly across breakdown → drop transitions in Spot 32s mode.
-* **Outer Quick Quit (`×`) Across Compact Pill & Studio HUD:** Dedicated `×` button (`Cmd+Q` / `Ctrl+Q`) with anti-misclick divider and Crimson Rose hover glow, alongside full macOS Universal & Windows `x64 / x86 / ARM64` support.
+* **Outer Quick Quit (`×`) & `BETA TEST KEY` Channel:** Dedicated `×` button (`Cmd+Q` / `Ctrl+Q`) on Compact Pill & Studio HUD, plus opt-in Ed25519 **Beta Test Key** update channel in the Update sheet across macOS Universal & Windows `x64 / x86 / ARM64`.
 
 ---
 
 ## Why MLV?
 
-| Feature | **MLV `v1.1.0` (Free Desktop App)** | Paid Real-Time Key/BPM Tools | Online Web Chord/BPM Uploaders |
+| Feature | **MLV `v1.1.1` (Free Desktop App)** | Paid Real-Time Key/BPM Tools | Online Web Chord/BPM Uploaders |
 |---|---|---|---|
 | **Price & Account** | **100% Free**, no login or paywall | Paid subscription / license | Free tiers with limits / ads |
 | **Audio Privacy** | **100% offline local C++20 DSP** | Offline | Must upload audio / wait in queue |
@@ -43,17 +44,17 @@ It is **100% free**, runs completely offline with zero account, zero cloud uploa
 
 ---
 
-## Download (`v1.1.0`)
+## Download (`v1.1.1`)
 
-| Platform | Installer / Package (`v1.1.0`) | Notes |
+| Platform | Installer / Package (`v1.1.1`) | Notes |
 |---|---|---|
-| **macOS** *(Apple Silicon + Intel)* | [`MLV_Setup_macOS.pkg`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Setup_macOS.pkg) | Standard installer to `/Applications` |
-| **Windows 64-bit (`x64`)** *(Installer)* | [`MLV_Setup_Windows_x64.exe`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Setup_Windows_x64.exe) | Per-user install, no Admin rights required |
-| **Windows 64-bit (`x64`)** *(Portable)* | [`MLV_Windows_x64_UNSIGNED-DEV.zip`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Windows_x64_UNSIGNED-DEV.zip) | Extract and run `MLV.exe` directly |
-| **Windows 32-bit (`x86`)** *(Installer)* | [`MLV_Setup_Windows_x86.exe`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Setup_Windows_x86.exe) | 32-bit Windows 7 / 8 / 10 / 11 installer |
-| **Windows 32-bit (`x86`)** *(Portable)* | [`MLV_Windows_x86_UNSIGNED-DEV.zip`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Windows_x86_UNSIGNED-DEV.zip) | Extract and run 32-bit `MLV.exe` directly |
-| **Windows ARM64 (`arm64`)** *(Installer)* | [`MLV_Setup_Windows_arm64.exe`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Setup_Windows_arm64.exe) | Native ARM64 for Snapdragon / ARM PCs |
-| **Windows ARM64 (`arm64`)** *(Portable)* | [`MLV_Windows_arm64_UNSIGNED-DEV.zip`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.0/MLV_Windows_arm64_UNSIGNED-DEV.zip) | Extract and run native ARM64 `MLV.exe` |
+| **macOS** *(Apple Silicon + Intel)* | [`MLV_Setup_macOS.pkg`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.1/MLV_Setup_macOS.pkg) | Standard installer to `/Applications` |
+| **Windows 64-bit (`x64`)** *(Installer)* | [`MLV_Setup_Windows_x64.exe`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.1/MLV_Setup_Windows_x64.exe) | Per-user install, no Admin rights required |
+| **Windows 64-bit (`x64`)** *(Portable)* | [`MLV_Windows_x64_UNSIGNED-DEV.zip`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.1/MLV_Windows_x64_UNSIGNED-DEV.zip) | Extract and run `MLV.exe` directly |
+| **Windows 32-bit (`x86`)** *(Installer)* | [`MLV_Setup_Windows_x86.exe`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.1/MLV_Setup_Windows_x86.exe) | 32-bit Windows 7 / 8 / 10 / 11 installer |
+| **Windows 32-bit (`x86`)** *(Portable)* | [`MLV_Windows_x86_UNSIGNED-DEV.zip`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.1/MLV_Windows_x86_UNSIGNED-DEV.zip) | Extract and run 32-bit `MLV.exe` directly |
+| **Windows ARM64 (`arm64`)** *(Installer)* | [`MLV_Setup_Windows_arm64.exe`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.1/MLV_Setup_Windows_arm64.exe) | Native ARM64 for Snapdragon / ARM PCs |
+| **Windows ARM64 (`arm64`)** *(Portable)* | [`MLV_Windows_arm64_UNSIGNED-DEV.zip`](https://github.com/khangbachhh/mlv-alternative/releases/download/v1.1.1/MLV_Windows_arm64_UNSIGNED-DEV.zip) | Extract and run native ARM64 `MLV.exe` |
 
 <details>
 <summary>Archived generation 1.0: MLV <code>v1.0.5</code> (macOS &amp; Windows)</summary>
@@ -81,12 +82,12 @@ It is **100% free**, runs completely offline with zero account, zero cloud uploa
 * **Zero network audio & zero tracking:** All DSP, chord inference, and MIDI export run locally in C++20. The only optional network requests are explicit update manifest checks (verified via embedded **Ed25519 signature + SHA-256**) and user-submitted feedback.
 * **Verified in-app updates:** Every update downloaded inside MLV is checked against the Ed25519-signed [`deploy/version_1x.json`](deploy/version_1x.json) SHA-256 digest before launch.
 
-| `v1.1.0` Installer | SHA-256 Digest |
+| `v1.1.1` Installer | SHA-256 Digest |
 |---|---|
-| `MLV_Setup_macOS.pkg` | `2fde13b0af1bad61cc27d4c5b60f0337467063fd34c634fc6ad6e043927444f6` |
-| `MLV_Setup_Windows_x64.exe` | `860203e5b160f12d10cdc3739dcbef84e47674cbaeed7ffeca1780ee3e71c068` |
-| `MLV_Setup_Windows_x86.exe` | `dba4ce0324e59effa247925dbbfd900fb4f3c25bf02b5361f7e173b7065a59dc` |
-| `MLV_Setup_Windows_arm64.exe` | `12f8593f54610a9aaff9a1834dc484058582608e4fd68d6adc155edae8741565` |
+| `MLV_Setup_macOS.pkg` | `58cf915a745f5376ec2c594ab810934f32fa3658d2234d8bf7f09409ceb6f0d8` |
+| `MLV_Setup_Windows_x64.exe` | `942552c7ab1b30c5fe77f6c1963ba1e137cbbd8fc3603173dfe545ad25a983c0` |
+| `MLV_Setup_Windows_x86.exe` | `afbfd052070c963ebcb36af4c7e72c46bd30793c6f3fa68892ef39e41bc6a1c1` |
+| `MLV_Setup_Windows_arm64.exe` | `4256a9b009fcc9666a27365dfef6efeaaf574f6cf70585d5b9ab221ecf7b4944` |
 
 ---
 
@@ -163,17 +164,18 @@ MLV is 100% free. If it helps your workflow, you can buy the author a coffee via
 
 <p align="center">
   <a href="https://imbartist.pages.dev/mlv/?lang=vi">
-    <img src="https://imbartist.pages.dev/mlv/assets/mlv_showcase_v11_vi.png?v=1" alt="Giao diện Studio HUD và Thanh thu gọn MLV v1.1.0" width="880" />
+    <img src="https://imbartist.pages.dev/mlv/assets/mlv_showcase_v11_vi.png?v=1" alt="Giao diện Studio HUD và Thanh thu gọn MLV v1.1.1" width="880" />
   </a>
 </p>
 
-**MLV (`v1.1.0`)** là ứng dụng desktop C++20 gọn nhẹ cho **macOS** và **Windows**, nhận diện **tông nhạc (Camelot / Major–Minor)**, **BPM**, **vòng hợp âm thời gian thực 60 lớp (gồm cả `7 / maj7 / m7`)**, **xuất thẳng file MIDI chuẩn tempo (1-Click Export MIDI)**, **độ lệch A4 (cents)**, **6 gợi ý hòa âm** và **phổ 84 nốt (C1–B7)** theo thời gian thực hoặc kéo thả file **WAV, MP3, FLAC, AIFF, M4A** (lưu 200 bài, xuất CSV UTF-8), **miễn phí 100%** và ghim nổi không cướp focus DAW.
+**MLV (`v1.1.1`)** là ứng dụng desktop C++20 gọn nhẹ cho **macOS** và **Windows**, nhận diện **tông nhạc (Camelot / Major–Minor)**, **BPM**, **vòng hợp âm thời gian thực 60 lớp (gồm cả `7 / maj7 / m7`)**, **xuất thẳng file MIDI chuẩn tempo (1-Click Export MIDI)**, **độ lệch A4 (cents)**, **6 gợi ý hòa âm** và **phổ 84 nốt (C1–B7)** theo thời gian thực hoặc kéo thả file **WAV, MP3, FLAC, AIFF, M4A** (lưu 200 bài, xuất CSV UTF-8), **miễn phí 100%** và ghim nổi không cướp focus DAW.
 
-* **Điểm mới chính thức trên `v1.1.0`:**
+* **Điểm mới chính thức trên `v1.1.1`:**
+  * **Cân bằng nhận diện Key Trưởng ↔ Thứ hai chiều (Variant H3):** Sửa lỗi đo nhầm giữa giọng Trưởng và Thứ tương đối (`Spot25: 82.7%` / `Compat: 90.7%` trên 162 track test với `0` hồi quy), xử lý ổn định cả vòng `bVI–bVII–i`, Harmonic Minor lẫn Pop Major `I–V–vi–IV` / `I–iii–vi–IV`.
   * **Live Chord Progression (60 lớp, gồm cả hợp âm `7 / maj7 / m7`):** Kết hợp **NNLS + AI INT8 TCN + Viterbi** bắt hợp âm mượt, đầy đủ và tô sáng hợp âm nằm trong scale.
   * **Xuất file MIDI theo tempo (1-Click Export MIDI):** Bấm là xuất ngay file `.mid` xếp sẵn voicing 4 nốt kéo thẳng vào **FL Studio / Ableton / Logic**.
   * **Khóa Tempo chống lệch Vocal & LogCQT Sub-Bass:** Hết nhảy `0.1–0.5 BPM` khi vocal/nhạc cụ vào, bắt Key sub-bass sâu & phục hồi mượt qua breakdown → drop.
-  * **Nút tắt nhanh `×` ngay bên ngoài** trên cả Thanh thu gọn (`580px`) & Studio HUD (`Cmd+Q` / `Ctrl+Q`).
-* **Tải xuống `v1.1.0`:** **v1.1.0** đã phát hành chính thức tại [imbartist.pages.dev/mlv/vi/](https://imbartist.pages.dev/mlv/vi/) · [GitHub Releases](https://github.com/khangbachhh/mlv-alternative/releases/tag/v1.1.0) *(nhánh cũ `v1.0.5` vẫn được lưu vĩnh viễn tại mục [Lịch sử phiên bản](https://imbartist.pages.dev/mlv/vi/#lich-su))*.
+  * **Nút tắt nhanh `×` & kênh `BETA TEST KEY`:** Có nút `×` bên ngoài (`Cmd+Q` / `Ctrl+Q`) và hỗ trợ mã thử nghiệm Beta ký số Ed25519 ngay trong hộp thoại Cập nhật.
+* **Tải xuống `v1.1.1`:** **v1.1.1** đã phát hành chính thức tại [imbartist.pages.dev/mlv/vi/](https://imbartist.pages.dev/mlv/vi/) · [GitHub Releases](https://github.com/khangbachhh/mlv-alternative/releases/tag/v1.1.1) *(nhánh cũ `v1.0.5` vẫn được lưu vĩnh viễn tại mục [Lịch sử phiên bản](https://imbartist.pages.dev/mlv/vi/#lich-su))*.
 * **Tương thích:** macOS `14.2+` thu toàn hệ thống / từng app không cần driver ảo (`13.0–14.1` dùng offline & Input/BlackHole; chạy native cả Apple Silicon & Intel); Windows `7/8/8.1/10/11` cho cả `x64` (64-bit), `x86` (32-bit) và `ARM64` native, độc lập không cần `.NET`/`VC++` *(Windows N/KN đọc MP3/FLAC/M4A cần Media Feature Pack)*. Hộp thoại **Góp ý / Báo lỗi** có sẵn ngay trong cả app macOS và Windows.
 * **Ủng hộ tác giả (tự nguyện):** **MoMo / VietQR** `PSP2633711500000132` (`PHAM KHANG BACH`) · **Ko-fi** https://ko-fi.com/khangbachhh
